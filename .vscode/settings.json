@@ -1,0 +1,17 @@
+{
+  // Token observability for the demos — enable BEFORE reproducing anything;
+  // capture is not retroactive.
+
+  // Local harness sessions (VS Code built-in agent)
+  "github.copilot.chat.agentDebugLog.fileLogging.enabled": true,
+
+  // Copilot harness / Agent Host sessions (shared with Copilot CLI)
+  "chat.agentHost.agentDebugLog.enabled": true,
+
+  // Keep noise out of search results (= out of tool outputs = out of tokens)
+  "search.exclude": {
+    "**/.venv": true,
+    "**/__pycache__": true,
+    "**/.pytest_cache": true
+  }
+}
